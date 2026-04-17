@@ -1,0 +1,12 @@
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\bin\Debug\Examen Parcial 2.exe.config
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\bin\Debug\Examen Parcial 2.exe
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\bin\Debug\Examen Parcial 2.pdb
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\bin\Debug\Examen Parcial 2.xml
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen Parcial 2.vbprojAssemblyReference.cache
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen_Parcial_2.Form1.resources
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen_Parcial_2.Resources.resources
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen Parcial 2.vbproj.GenerateResource.cache
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen Parcial 2.vbproj.CoreCompileInputs.cache
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen Parcial 2.exe
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen Parcial 2.xml
+C:\SANTIAGO 24969\Examen Parcial 2\Examen Parcial 2\obj\Debug\Examen Parcial 2.pdb
